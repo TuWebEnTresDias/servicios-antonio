@@ -105,7 +105,7 @@ h1{max-width:650px;margin-bottom:23px;font-size:clamp(2.5rem,5.4vw,4.55rem);line
 .gallery-badge span{font-size:9px;letter-spacing:.13em;text-transform:uppercase}
 .gallery-badge strong{font-size:12px}
 .gallery-badge i{font-style:normal;font-size:12px;font-weight:800}
-.zone-section{padding:0 0 104px;background:#e8f0ee}
+.zone-section{padding-block:52px;background:#e8f0ee}
 .zone-card{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px;padding:31px 36px;border-radius:21px;background:var(--navy);color:white;box-shadow:0 18px 35px rgba(16,36,59,.16)}
 .zone-icon{width:56px;height:56px;display:grid;place-items:center;border-radius:18px;background:rgba(156,240,204,.12);color:#9cf0cc}
 .zone-icon svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -180,7 +180,7 @@ h1{max-width:650px;margin-bottom:23px;font-size:clamp(2.5rem,5.4vw,4.55rem);line
   .work-copy{max-width:600px}
   .work-gallery{min-height:350px;padding-left:9px}
   .work-image-main{height:340px}.work-image-secondary{height:260px}
-  .zone-section{padding-bottom:78px}
+  .zone-section{padding-block:39px}
   .zone-card{grid-template-columns:auto 1fr;padding:25px}
   .zone-card>.button{grid-column:1/-1;justify-self:start}
   .faq-layout{grid-template-columns:1fr;gap:30px}
