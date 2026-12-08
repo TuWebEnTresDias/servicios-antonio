@@ -234,3 +234,10 @@ h1{max-width:650px;margin-bottom:23px;font-size:clamp(2.5rem,5.4vw,4.55rem);line
 .ramal-media figcaption{font-size:.77rem;line-height:1.4;padding:8px 3px 3px;color:var(--navy)}
 @media(max-width:760px){.ramal-work{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.ramal-work{padding:18px}.ramal-media{grid-template-columns:minmax(0,1fr);max-width:260px;margin-inline:auto}}
+
+.destape-work{margin-top:clamp(26px,5vw,56px);padding:clamp(18px,4vw,36px);border:1px solid #cfdfdb;border-radius:24px;background:#f8fcfb;scroll-margin-top:95px}
+.destape-heading{max-width:680px;margin-bottom:20px}
+.destape-media{grid-template-columns:repeat(4,minmax(0,1fr));max-width:none}
+.destape-media img,.destape-media video{aspect-ratio:3/4}
+@media(max-width:920px){.destape-media{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){.destape-media{grid-template-columns:minmax(0,1fr);max-width:290px;margin-inline:auto}}
